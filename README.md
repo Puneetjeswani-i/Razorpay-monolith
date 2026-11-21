@@ -2,7 +2,7 @@
 
 A Razorpay-style payment gateway backend built as a single **Spring Boot** application. It covers the core flow of a real payment platform: merchant onboarding, API keys, orders, payments across multiple methods, card tokenization, webhooks and settlements.
 
-> The microservices version of this project lives in a separate repo: [razorpay-microservices](https://github.com/Puneetjeswani-i/razorpay-microservices).
+> The microservices version of this project lives in a separate repo: [Razorpay-microservices](https://github.com/Puneetjeswani-i/Razorpay-microservices).
 
 ## Tech stack
 
