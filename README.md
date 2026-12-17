@@ -90,8 +90,10 @@ Connection settings are read from environment variables, with local defaults in 
 | `DB_USER` / `DB_PASS` | values from `services.docker-compose.yaml` |
 | `REDIS_HOST` / `REDIS_PORT` | `localhost` / `6379` |
 | `KAFKA_BROKERS` | `localhost:29092` |
+| `VAULT_MASTER_KEY` | none, required (`openssl rand -base64 32`) |
+| `JWT_SECRET` | none, required (`openssl rand -base64 32`) |
 
-> The JWT secret and vault master key in `application.yaml` are development values only. Replace them before deploying anywhere real.
+> The JWT secret and vault master key are never stored in the repository. Set both before starting the app.
 
 ## Planned: refund flow
 
